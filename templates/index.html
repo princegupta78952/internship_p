@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Summarizer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Review Summarizer</h1>
+        <p style="text-align: center;">Analyze and summarize product feedback with AI.</p>
+
+        <div class="ai-box">
+            <h3>✨ AI Insights</h3>
+            <p id="summary-text">Click the button below to generate an AI summary of all reviews...</p>
+            <button onclick="fetchSummary()">Update AI Summary</button>
+        </div>
+
+        <div class="review-form">
+            <h3>Leave a Review</h3>
+            <input type="text" id="name" placeholder="Your Name">
+            <select id="rating">
+                <option value="5">5 Stars ⭐⭐⭐⭐⭐</option>
+                <option value="4">4 Stars ⭐⭐⭐⭐</option>
+                <option value="3">3 Stars ⭐⭐⭐</option>
+                <option value="2">2 Stars ⭐⭐</option>
+                <option value="1">1 Star ⭐</option>
+            </select>
+            <textarea id="review-text" placeholder="Write your feedback here..."></textarea>
+            <button onclick="submitReview()">Submit Review</button>
+        </div>
+
+        <div id="reviews-list">
+            <h3>Customer Reviews</h3>
+            </div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>

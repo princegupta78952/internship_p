@@ -1,0 +1,14 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Database
+instance/
+reviews.db
+
+# Secrets 
+.env
+
+# OS related
+.DS_Store
